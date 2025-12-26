@@ -1,0 +1,28 @@
+Step 1: Data Acquisition & Environment Setup
+The goal is to prepare your workspace and bring the data into Python.
+The Dataset: You are using the Titanic dataset, which contains passenger information like age, sex, and class.
+The Library: Pandas is used to load and manipulate the data, while Seaborn and Matplotlib are used for creating charts.
+The Action: Load `train.csv` into a "DataFrame" so Python can read it.
+
+Step 2: Data Cleaning (The "Pre-Processing" Phase)
+Raw data is often "dirty" with missing or inconsistent values. You must fix these to ensure your analysis is accurate.
+Identify Gaps: Check for missing values; in this dataset, Age and Cabin are usually the biggest issues.
+Imputation: Fill in missing values using logic. For example, fill missing ages with the median age of the group.
+Dropping Columns: If a column has too much missing data (like Cabin), it is removed entirely to avoid skewing results.
+
+Step 3: Exploratory Data Analysis (EDA)
+This is where you look for the "story" in the data by exploring relationships between variables.
+Univariate Analysis: Look at one variable at a time (e.g., "What was the overall survival rate?").
+Bivariate Analysis: Compare two variables to find correlations (e.g., "Did women survive more often than men?").
+Multivariate Analysis: Look at three or more variables together, such as Survival vs. Class vs. Gender.
+
+Step 4: Visualization & Pattern Identification
+You create charts to make the patterns obvious to any viewer.
+
+Heatmaps: Show which numbers are mathematically linked (e.g., Fare and Class).
+Bar/Count Plots: Clearly show the survival gap between groups like Male vs. Female or 1st Class vs. 3rd Class.
+
+Step 5: Final Insights & Conclusion
+The final step is summarizing what the data taught you.
+
+Outcome: You identify that survival was not random; it was heavily influenced by gender ("Women and children first") and socio-economic status (Ticket Class).
